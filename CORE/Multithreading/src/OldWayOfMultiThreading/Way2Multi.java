@@ -1,6 +1,6 @@
 package OldWayOfMultiThreading;
 
-class printTask implements Runnable{
+ class printTask implements Runnable{
     long startTime=System.currentTimeMillis();
 
     private char ch;

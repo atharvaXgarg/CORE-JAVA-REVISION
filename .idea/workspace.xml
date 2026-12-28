@@ -4,25 +4,28 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="70e1bf5b-1a5c-4e04-b7bf-735fa73b9b40" name="Changes" comment="enums , maps , generic classes">
-      <change afterPath="$PROJECT_DIR$/CORE/Inheritance/src/Threading.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CORE/Multithreading/src/OldWayOfMultiThreading/Ex_1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CORE/Multithreading/src/OldWayOfMultiThreading/Ex_2.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CORE/Multithreading/src/OldWayOfMultiThreading/JoinMethod.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CORE/Multithreading/src/OldWayOfMultiThreading/NeedOfMultiThreading.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CORE/Multithreading/src/OldWayOfMultiThreading/Road.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CORE/Multithreading/src/OldWayOfMultiThreading/SleepMethod.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CORE/Multithreading/src/OldWayOfMultiThreading/Synchronized_keyword.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CORE/Multithreading/src/OldWayOfMultiThreading/Way1Multi.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CORE/Multithreading/src/OldWayOfMultiThreading/Way2Multi.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/CORE/Multithreading/src/OldWayOfMultiThreading/priority_Thread.java" afterDir="false" />
+    <list default="true" id="70e1bf5b-1a5c-4e04-b7bf-735fa73b9b40" name="Changes" comment="changed variable name">
+      <change afterPath="$PROJECT_DIR$/CORE/Functional programming/src/live/atharvagarg/FilterAndReduce/TestingFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CORE/Functional programming/src/live/atharvagarg/FilterAndReduce/TestingReduce.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CORE/Functional programming/src/live/atharvagarg/lambda/TestingLambda.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CORE/Multithreading/src/Executor_service/MultiThread/FetchName.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CORE/Multithreading/src/Executor_service/MultiThread/TestingFutures.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CORE/Multithreading/src/Executor_service/MultiThread/TestingMultiThreadExecutor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CORE/Multithreading/src/Executor_service/singleThread/TestingSingleThreadExecutor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CORE/arrays/src/ObjectArray.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CORE/src/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CORE/Multithreading/src/OldWayOfMultiThreading/Way2Multi.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/Multithreading/src/OldWayOfMultiThreading/Way2Multi.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CORE/src/test.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/src/test.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="180" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -45,11 +48,74 @@
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/Atharva-Garg16/CORE-JAVA-REVISION.git&quot;,
-    &quot;accountId&quot;: &quot;2745030e-6a8c-490f-9cf8-0cf8bdc8cc6c&quot;
+    &quot;accountId&quot;: &quot;68dd4ad6-dfd6-48fc-bf5d-55dacaa55b42&quot;
   }
 }</component>
   <component name="HighlightingSettingsPerFile">
     <setting file="jar://$PROJECT_DIR$/../../../../Program Files/Java/jdk-26.0.1/lib/src.zip!/java.base/java/lang/Thread.java" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.000000000001963" />
+      <entry key="MS500" value="1.0045560522257362" />
+      <entry key="S2" value="1.2598081437483903" />
+      <entry key="S5" value="1.591935766656121" />
+      <entry key="S10" value="1.9408831567776714" />
+      <entry key="S30" value="4.212281179123806" />
+      <entry key="S60" value="7.668686191268714" />
+      <entry key="M2" value="13.174570633702535" />
+      <entry key="M5" value="22.640225941237937" />
+      <entry key="M10" value="28.804460788662876" />
+      <entry key="M15" value="31.460716965070656" />
+      <entry key="M30" value="34.50391101133005" />
+      <entry key="H1" value="36.19077629899579" />
+      <entry key="H2" value="37.07947968481759" />
+      <entry key="H4" value="37.53568317055273" />
+      <entry key="D1" value="37.92204354580507" />
+      <entry key="W1" value="37.98884930599223" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.6133191635592125E-83" />
+      <entry key="MS500" value="2.7640383130380262E-17" />
+      <entry key="S2" value="7.280092533113319E-5" />
+      <entry key="S5" value="0.025081785389803712" />
+      <entry key="S10" value="0.22209329960278526" />
+      <entry key="S30" value="1.26731206866387" />
+      <entry key="S60" value="2.454170777878325" />
+      <entry key="M2" value="4.476942428361574" />
+      <entry key="M5" value="8.14089519733351" />
+      <entry key="M10" value="10.514371763288965" />
+      <entry key="M15" value="11.52815402268372" />
+      <entry key="M30" value="12.682664620221797" />
+      <entry key="H1" value="13.319461138174486" />
+      <entry key="H2" value="13.654059944039478" />
+      <entry key="H4" value="13.825586094933533" />
+      <entry key="D1" value="13.970728210241381" />
+      <entry key="W1" value="13.995813319234609" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.9313912883564907E-5" />
+      <entry key="MS500" value="0.11570624561384639" />
+      <entry key="S2" value="0.7822888512168407" />
+      <entry key="S5" value="1.356441293550598" />
+      <entry key="S10" value="1.9778403288588877" />
+      <entry key="S30" value="5.309399310014874" />
+      <entry key="S60" value="9.939591264081308" />
+      <entry key="M2" value="17.466217586502495" />
+      <entry key="M5" value="30.640733197193946" />
+      <entry key="M10" value="39.2276208703039" />
+      <entry key="M15" value="42.92212224226205" />
+      <entry key="M30" value="47.149830768378486" />
+      <entry key="H1" value="49.49093790697702" />
+      <entry key="H2" value="50.723646609413464" />
+      <entry key="H4" value="51.35626044544716" />
+      <entry key="D1" value="51.89192816847752" />
+      <entry key="W1" value="51.98454189587713" />
+    </decayedShown>
   </component>
   <component name="ProblemsViewState">
     <option name="selectedTabId" value="CurrentFile" />
@@ -97,6 +163,7 @@
     "Application.Method_Overload.executor": "Run",
     "Application.MotorCycle.executor": "Run",
     "Application.NumberOccurrence.executor": "Run",
+    "Application.ObjectArray.executor": "Run",
     "Application.OldImplementation.executor": "Run",
     "Application.PatternWithoutLogic.executor": "Run",
     "Application.Read_From_file.executor": "Run",
@@ -113,6 +180,12 @@
     "Application.TestSleep.executor": "Run",
     "Application.TestState.executor": "Run",
     "Application.TestingDaysOfWeek.executor": "Run",
+    "Application.TestingFilterAndReduce.executor": "Run",
+    "Application.TestingFutures.executor": "Run",
+    "Application.TestingLambda.executor": "Run",
+    "Application.TestingMultiThreadExecutor.executor": "Run",
+    "Application.TestingReduce.executor": "Run",
+    "Application.TestingSingleThreadExecutor.executor": "Run",
     "Application.ThrowsAndThrow.executor": "Run",
     "Application.TryCatchBlock.executor": "Run",
     "Application.TwoWheeler.executor": "Run",
@@ -137,15 +210,18 @@
     "Application.testGeneric_Class.executor": "Run",
     "Application.use.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
+    "junie.onboarding.icon.badge.shown": "true",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/hp/IdeaProjects/CORE-JAVA-REVISION/.idea",
+    "last_opened_file_path": "C:/Users/hp/IdeaProjects/CORE-JAVA-REVISION",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
@@ -153,10 +229,13 @@
     "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/hp/IdeaProjects/CORE-JAVA-REVISION/CORE/Functional programming/src/Main.java",
     "project.structure.last.edited": "Modules",
     "project.structure.proportion": "0.0",
     "project.structure.side.proportion": "0.0",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
     "settings.editor.selected.configurable": "preferences.keymap",
+    "to.speed.mode.migration.done": "true",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -231,7 +310,39 @@
       <workItem from="1791553699789" duration="3570000" />
       <workItem from="1791608820620" duration="5906000" />
       <workItem from="1791621703423" duration="668000" />
-      <workItem from="1791625436337" duration="2635000" />
+      <workItem from="1791625436337" duration="3345000" />
+      <workItem from="1791856210509" duration="2750000" />
+      <workItem from="1791859485077" duration="309000" />
+      <workItem from="1791959369392" duration="450000" />
+      <workItem from="1791961031242" duration="17000" />
+      <workItem from="1791970854672" duration="1618000" />
+      <workItem from="1791972987217" duration="621000" />
+      <workItem from="1792055725516" duration="23000" />
+      <workItem from="1792057212982" duration="236000" />
+      <workItem from="1792156548325" duration="10000" />
+      <workItem from="1793795213010" duration="4902000" />
+      <workItem from="1793941942933" duration="9000" />
+      <workItem from="1794015444484" duration="1008000" />
+      <workItem from="1794054193213" duration="914000" />
+      <workItem from="1794127834196" duration="113000" />
+      <workItem from="1794127962882" duration="4000" />
+      <workItem from="1794200090388" duration="11018000" />
+      <workItem from="1794320216494" duration="2027000" />
+      <workItem from="1794464695825" duration="16000" />
+      <workItem from="1794465303600" duration="1634000" />
+      <workItem from="1794578290533" duration="18000" />
+      <workItem from="1795690957277" duration="97000" />
+      <workItem from="1796082747840" duration="621000" />
+      <workItem from="1796861199623" duration="663000" />
+      <workItem from="1797230617736" duration="233000" />
+      <workItem from="1797231332679" duration="1554000" />
+      <workItem from="1797382617983" duration="125000" />
+      <workItem from="1797401220129" duration="889000" />
+      <workItem from="1797404434974" duration="1356000" />
+      <workItem from="1797409760573" duration="5000" />
+      <workItem from="1797502626872" duration="994000" />
+      <workItem from="1798202704004" duration="5000" />
+      <workItem from="1798423638120" duration="253000" />
     </task>
     <task id="LOCAL-00001" summary="restructured">
       <option name="closed" value="true" />
@@ -369,7 +480,23 @@
       <option name="project" value="LOCAL" />
       <updated>1791421383281</updated>
     </task>
-    <option name="localTasksCounter" value="18" />
+    <task id="LOCAL-00018" summary="old way of multithreading">
+      <option name="closed" value="true" />
+      <created>1791719742196</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1791719742196</updated>
+    </task>
+    <task id="LOCAL-00019" summary="changed variable name">
+      <option name="closed" value="true" />
+      <created>1791859517160</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1791859517161</updated>
+    </task>
+    <option name="localTasksCounter" value="20" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -403,7 +530,9 @@
     <MESSAGE value="exception handling, file handling" />
     <MESSAGE value="Collections class, queue interface , set interface" />
     <MESSAGE value="enums , maps , generic classes" />
-    <option name="LAST_COMMIT_MESSAGE" value="enums , maps , generic classes" />
+    <MESSAGE value="old way of multithreading" />
+    <MESSAGE value="changed variable name" />
+    <option name="LAST_COMMIT_MESSAGE" value="changed variable name" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

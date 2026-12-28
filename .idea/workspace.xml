@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="70e1bf5b-1a5c-4e04-b7bf-735fa73b9b40" name="Changes" comment="object array , executor service and functional programming" />
+    <list default="true" id="70e1bf5b-1a5c-4e04-b7bf-735fa73b9b40" name="Changes" comment="for name Class method">
+      <change afterPath="$PROJECT_DIR$/CORE/Class_and_object/src/AnonymousObject.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -123,6 +125,7 @@
     "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "Application.AccessEmployee.executor": "Run",
     "Application.AddTwoNums.executor": "Run",
+    "Application.AnonymousClass1.executor": "Run",
     "Application.ArrayIndexException.executor": "Run",
     "Application.ArrayReverse.executor": "Run",
     "Application.ArrayTest.executor": "Run",
@@ -192,6 +195,7 @@
     "Application.sequence.executor": "Run",
     "Application.studentTest.executor": "Run",
     "Application.test.executor": "Run",
+    "Application.test1.executor": "Run",
     "Application.testBox.executor": "Run",
     "Application.testGeneric_Class.executor": "Run",
     "Application.use.executor": "Run",
@@ -329,6 +333,7 @@
       <workItem from="1797502626872" duration="994000" />
       <workItem from="1798202704004" duration="5000" />
       <workItem from="1798423638120" duration="660000" />
+      <workItem from="1798442737401" duration="672000" />
     </task>
     <task id="LOCAL-00001" summary="restructured">
       <option name="closed" value="true" />
@@ -498,7 +503,15 @@
       <option name="project" value="LOCAL" />
       <updated>1798423968145</updated>
     </task>
-    <option name="localTasksCounter" value="22" />
+    <task id="LOCAL-00022" summary="for name Class method">
+      <option name="closed" value="true" />
+      <created>1798442930399</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1798442930399</updated>
+    </task>
+    <option name="localTasksCounter" value="23" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -535,7 +548,8 @@
     <MESSAGE value="old way of multithreading" />
     <MESSAGE value="changed variable name" />
     <MESSAGE value="object array , executor service and functional programming" />
-    <option name="LAST_COMMIT_MESSAGE" value="object array , executor service and functional programming" />
+    <MESSAGE value="for name Class method" />
+    <option name="LAST_COMMIT_MESSAGE" value="for name Class method" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

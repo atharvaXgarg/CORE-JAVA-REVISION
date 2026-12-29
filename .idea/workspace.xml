@@ -4,8 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="70e1bf5b-1a5c-4e04-b7bf-735fa73b9b40" name="Changes" comment="for name Class method">
-      <change afterPath="$PROJECT_DIR$/CORE/Class_and_object/src/AnonymousObject.java" afterDir="false" />
+    <list default="true" id="70e1bf5b-1a5c-4e04-b7bf-735fa73b9b40" name="Changes" comment="Anonymous Object">
+      <change afterPath="$PROJECT_DIR$/CORE/Class_and_object/src/SuperKw.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -120,115 +121,116 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "Application.AccessEmployee.executor": "Run",
-    "Application.AddTwoNums.executor": "Run",
-    "Application.AnonymousClass1.executor": "Run",
-    "Application.ArrayIndexException.executor": "Run",
-    "Application.ArrayReverse.executor": "Run",
-    "Application.ArrayTest.executor": "Run",
-    "Application.BankAccount.executor": "Run",
-    "Application.BankUser.executor": "Run",
-    "Application.BuilderAndBuffer.executor": "Run",
-    "Application.CSE_DEPTTest.executor": "Run",
-    "Application.Calculator.executor": "Run",
-    "Application.Code_Blocks_Test.executor": "Run",
-    "Application.Collections_utilityTest.executor": "Run",
-    "Application.ConstructorOverload.executor": "Run",
-    "Application.DeletionOfElement.executor": "Run",
-    "Application.DieGame.executor": "Run",
-    "Application.EqualsAndHashcodeTest.executor": "Run",
-    "Application.Ex_1.executor": "Run",
-    "Application.Ex_2.executor": "Run",
-    "Application.Exception_Stack.executor": "Run",
-    "Application.Excercise_1.executor": "Run",
-    "Application.Finally_block.executor": "Run",
-    "Application.FreqCount.executor": "Run",
-    "Application.HetrogeneousArray.executor": "Run",
-    "Application.In1.executor": "Run",
-    "Application.JoinMethod.executor": "Run",
-    "Application.Method_Overload.executor": "Run",
-    "Application.MotorCycle.executor": "Run",
-    "Application.NumberOccurrence.executor": "Run",
-    "Application.ObjectArray.executor": "Run",
-    "Application.OldImplementation.executor": "Run",
-    "Application.PatternWithoutLogic.executor": "Run",
-    "Application.Read_From_file.executor": "Run",
-    "Application.Rec_string_palindrome.executor": "Run",
-    "Application.Recurse.executor": "Run",
-    "Application.Road.executor": "Run",
-    "Application.SimpleInterest.executor": "Run",
-    "Application.Student.executor": "Run",
-    "Application.SwapArrListMembers.executor": "Run",
-    "Application.Synchronized_keyword.executor": "Run",
-    "Application.Test.executor": "Run",
-    "Application.TestClass.executor": "Run",
-    "Application.TestDog.executor": "Run",
-    "Application.TestSleep.executor": "Run",
-    "Application.TestState.executor": "Run",
-    "Application.TestingDaysOfWeek.executor": "Run",
-    "Application.TestingFilterAndReduce.executor": "Run",
-    "Application.TestingFutures.executor": "Run",
-    "Application.TestingLambda.executor": "Run",
-    "Application.TestingMultiThreadExecutor.executor": "Run",
-    "Application.TestingReduce.executor": "Run",
-    "Application.TestingSingleThreadExecutor.executor": "Run",
-    "Application.ThrowsAndThrow.executor": "Run",
-    "Application.TryCatchBlock.executor": "Run",
-    "Application.TwoWheeler.executor": "Run",
-    "Application.UserInput.executor": "Run",
-    "Application.Way2Multi.executor": "Run",
-    "Application.Wc1.executor": "Run",
-    "Application.Writing_Best_way.executor": "Run",
-    "Application.Writing_To_File.executor": "Run",
-    "Application.array_List.executor": "Run",
-    "Application.do_while.executor": "Run",
-    "Application.first.executor": "Run",
-    "Application.map_Inter.executor": "Run",
-    "Application.newSet.executor": "Run",
-    "Application.p1.executor": "Run",
-    "Application.passByReference.executor": "Run",
-    "Application.passByValue.executor": "Run",
-    "Application.priority_Thread.executor": "Run",
-    "Application.sequence.executor": "Run",
-    "Application.studentTest.executor": "Run",
-    "Application.test.executor": "Run",
-    "Application.test1.executor": "Run",
-    "Application.testBox.executor": "Run",
-    "Application.testGeneric_Class.executor": "Run",
-    "Application.use.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "junie.onboarding.icon.badge.shown": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/hp/IdeaProjects/CORE-JAVA-REVISION",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "onboarding.tips.debug.path": "C:/Users/hp/IdeaProjects/CORE-JAVA-REVISION/CORE/Functional programming/src/Main.java",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.0",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "preferences.keymap",
-    "to.speed.mode.migration.done": "true",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Application.AccessEmployee.executor&quot;: &quot;Run&quot;,
+    &quot;Application.AddTwoNums.executor&quot;: &quot;Run&quot;,
+    &quot;Application.AnonymousClass1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ArrayIndexException.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ArrayReverse.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ArrayTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.BankAccount.executor&quot;: &quot;Run&quot;,
+    &quot;Application.BankUser.executor&quot;: &quot;Run&quot;,
+    &quot;Application.BuilderAndBuffer.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CSE_DEPTTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Calculator.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Code_Blocks_Test.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Collections_utilityTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ConstructorOverload.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DeletionOfElement.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DieGame.executor&quot;: &quot;Run&quot;,
+    &quot;Application.EqualsAndHashcodeTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Ex_1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Ex_2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Exception_Stack.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Excercise_1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Finally_block.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FreqCount.executor&quot;: &quot;Run&quot;,
+    &quot;Application.HetrogeneousArray.executor&quot;: &quot;Run&quot;,
+    &quot;Application.In1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.JoinMethod.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Method_Overload.executor&quot;: &quot;Run&quot;,
+    &quot;Application.MotorCycle.executor&quot;: &quot;Run&quot;,
+    &quot;Application.NumberOccurrence.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ObjectArray.executor&quot;: &quot;Run&quot;,
+    &quot;Application.OldImplementation.executor&quot;: &quot;Run&quot;,
+    &quot;Application.PatternWithoutLogic.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Read_From_file.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Rec_string_palindrome.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Recurse.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Road.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SimpleInterest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Student.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SwapArrListMembers.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Synchronized_keyword.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Test.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TestClass.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TestDog.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TestSleep.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TestState.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TestX.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TestingDaysOfWeek.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TestingFilterAndReduce.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TestingFutures.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TestingLambda.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TestingMultiThreadExecutor.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TestingReduce.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TestingSingleThreadExecutor.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ThrowsAndThrow.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TryCatchBlock.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TwoWheeler.executor&quot;: &quot;Run&quot;,
+    &quot;Application.UserInput.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Way2Multi.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Wc1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Writing_Best_way.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Writing_To_File.executor&quot;: &quot;Run&quot;,
+    &quot;Application.array_List.executor&quot;: &quot;Run&quot;,
+    &quot;Application.do_while.executor&quot;: &quot;Run&quot;,
+    &quot;Application.first.executor&quot;: &quot;Run&quot;,
+    &quot;Application.map_Inter.executor&quot;: &quot;Run&quot;,
+    &quot;Application.newSet.executor&quot;: &quot;Run&quot;,
+    &quot;Application.p1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.passByReference.executor&quot;: &quot;Run&quot;,
+    &quot;Application.passByValue.executor&quot;: &quot;Run&quot;,
+    &quot;Application.priority_Thread.executor&quot;: &quot;Run&quot;,
+    &quot;Application.sequence.executor&quot;: &quot;Run&quot;,
+    &quot;Application.studentTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.test.executor&quot;: &quot;Run&quot;,
+    &quot;Application.test1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.testBox.executor&quot;: &quot;Run&quot;,
+    &quot;Application.testGeneric_Class.executor&quot;: &quot;Run&quot;,
+    &quot;Application.use.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/hp/IdeaProjects/CORE-JAVA-REVISION&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/hp/IdeaProjects/CORE-JAVA-REVISION/CORE/Functional programming/src/Main.java&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.keymap&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\hp\IdeaProjects\CORE-JAVA-REVISION\.idea" />
@@ -333,7 +335,8 @@
       <workItem from="1797502626872" duration="994000" />
       <workItem from="1798202704004" duration="5000" />
       <workItem from="1798423638120" duration="660000" />
-      <workItem from="1798442737401" duration="672000" />
+      <workItem from="1798442737401" duration="2880000" />
+      <workItem from="1798526668288" duration="128000" />
     </task>
     <task id="LOCAL-00001" summary="restructured">
       <option name="closed" value="true" />
@@ -511,7 +514,23 @@
       <option name="project" value="LOCAL" />
       <updated>1798442930399</updated>
     </task>
-    <option name="localTasksCounter" value="23" />
+    <task id="LOCAL-00023" summary="Anonymous Object">
+      <option name="closed" value="true" />
+      <created>1798443458634</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1798443458634</updated>
+    </task>
+    <task id="LOCAL-00024" summary="Anonymous Object">
+      <option name="closed" value="true" />
+      <created>1798443665177</created>
+      <option name="number" value="00024" />
+      <option name="presentableId" value="LOCAL-00024" />
+      <option name="project" value="LOCAL" />
+      <updated>1798443665177</updated>
+    </task>
+    <option name="localTasksCounter" value="25" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -549,7 +568,8 @@
     <MESSAGE value="changed variable name" />
     <MESSAGE value="object array , executor service and functional programming" />
     <MESSAGE value="for name Class method" />
-    <option name="LAST_COMMIT_MESSAGE" value="for name Class method" />
+    <MESSAGE value="Anonymous Object" />
+    <option name="LAST_COMMIT_MESSAGE" value="Anonymous Object" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

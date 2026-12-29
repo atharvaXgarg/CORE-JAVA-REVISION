@@ -4,8 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="70e1bf5b-1a5c-4e04-b7bf-735fa73b9b40" name="Changes" comment="added comment that seen something similar in lambda expression (anonymous inner class)">
-      <change beforePath="$PROJECT_DIR$/CORE/Multithreading/src/OldWayOfMultiThreading/Road.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/Multithreading/src/OldWayOfMultiThreading/EnnumKwAndMultiThread.java" afterDir="false" />
+    <list default="true" id="70e1bf5b-1a5c-4e04-b7bf-735fa73b9b40" name="Changes" comment="Enum keyword">
+      <change beforePath="$PROJECT_DIR$/CORE/Basics/src/Value_Reference/passByReference.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CORE/Basics/src/Value_Reference/passByValue.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -337,7 +338,7 @@
       <workItem from="1798423638120" duration="660000" />
       <workItem from="1798442737401" duration="2880000" />
       <workItem from="1798526668288" duration="128000" />
-      <workItem from="1798530806418" duration="2265000" />
+      <workItem from="1798530806418" duration="2617000" />
     </task>
     <task id="LOCAL-00001" summary="restructured">
       <option name="closed" value="true" />
@@ -571,7 +572,15 @@
       <option name="project" value="LOCAL" />
       <updated>1798534872482</updated>
     </task>
-    <option name="localTasksCounter" value="30" />
+    <task id="LOCAL-00030" summary="Enum keyword">
+      <option name="closed" value="true" />
+      <created>1798536464592</created>
+      <option name="number" value="00030" />
+      <option name="presentableId" value="LOCAL-00030" />
+      <option name="project" value="LOCAL" />
+      <updated>1798536464592</updated>
+    </task>
+    <option name="localTasksCounter" value="31" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -589,7 +598,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="restructured" />
     <MESSAGE value="heterogeneous arrays in java" />
     <MESSAGE value="encapsulation , Switch case , ternary operator" />
     <MESSAGE value="recursion , do while, for each , Math class more functions" />
@@ -614,7 +622,8 @@
     <MESSAGE value="combining abstraction , polymorphism , class and object and inheritance in single oop module" />
     <MESSAGE value="aNONYMOUS INNER CLASS" />
     <MESSAGE value="added comment that seen something similar in lambda expression (anonymous inner class)" />
-    <option name="LAST_COMMIT_MESSAGE" value="added comment that seen something similar in lambda expression (anonymous inner class)" />
+    <MESSAGE value="Enum keyword" />
+    <option name="LAST_COMMIT_MESSAGE" value="Enum keyword" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

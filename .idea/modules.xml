@@ -2,21 +2,22 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/CORE/Abstraction Inheritance/Abstraction Inheritance.iml" filepath="$PROJECT_DIR$/CORE/Abstraction Inheritance/Abstraction Inheritance.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CORE/OOPS/Abstraction Inheritance/Abstraction Inheritance.iml" filepath="$PROJECT_DIR$/CORE/OOPS/Abstraction Inheritance/Abstraction Inheritance.iml" />
       <module fileurl="file://$PROJECT_DIR$/CORE/Basics/Basics.iml" filepath="$PROJECT_DIR$/CORE/Basics/Basics.iml" />
       <module fileurl="file://$PROJECT_DIR$/CORE/CORE.iml" filepath="$PROJECT_DIR$/CORE/CORE.iml" />
       <module fileurl="file://$PROJECT_DIR$/CORE/src/.idea/CORE-JAVA-REVISION.iml" filepath="$PROJECT_DIR$/CORE/src/.idea/CORE-JAVA-REVISION.iml" />
-      <module fileurl="file://$PROJECT_DIR$/CORE/Class_and_object/Class_and_object.iml" filepath="$PROJECT_DIR$/CORE/Class_and_object/Class_and_object.iml" />
-      <module fileurl="file://$PROJECT_DIR$/CORE/Encapsulation/Encapsulation.iml" filepath="$PROJECT_DIR$/CORE/Encapsulation/Encapsulation.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CORE/OOPS/Class_and_object/Class_and_object.iml" filepath="$PROJECT_DIR$/CORE/OOPS/Class_and_object/Class_and_object.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CORE/OOPS/Encapsulation/Encapsulation.iml" filepath="$PROJECT_DIR$/CORE/OOPS/Encapsulation/Encapsulation.iml" />
       <module fileurl="file://$PROJECT_DIR$/CORE/File Exception Handling/File Exception Handling.iml" filepath="$PROJECT_DIR$/CORE/File Exception Handling/File Exception Handling.iml" />
       <module fileurl="file://$PROJECT_DIR$/CORE/Functional programming/Functional programming.iml" filepath="$PROJECT_DIR$/CORE/Functional programming/Functional programming.iml" />
-      <module fileurl="file://$PROJECT_DIR$/CORE/Inheritance/Inheritance.iml" filepath="$PROJECT_DIR$/CORE/Inheritance/Inheritance.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CORE/OOPS/Inheritance/Inheritance.iml" filepath="$PROJECT_DIR$/CORE/OOPS/Inheritance/Inheritance.iml" />
       <module fileurl="file://$PROJECT_DIR$/CORE/MATH/MATH.iml" filepath="$PROJECT_DIR$/CORE/MATH/MATH.iml" />
       <module fileurl="file://$PROJECT_DIR$/CORE/Multithreading/Multithreading.iml" filepath="$PROJECT_DIR$/CORE/Multithreading/Multithreading.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CORE/OOPS/OOPS.iml" filepath="$PROJECT_DIR$/CORE/OOPS/OOPS.iml" />
       <module fileurl="file://$PROJECT_DIR$/CORE/Strings/Strings.iml" filepath="$PROJECT_DIR$/CORE/Strings/Strings.iml" />
       <module fileurl="file://$PROJECT_DIR$/CORE/arrays/arrays.iml" filepath="$PROJECT_DIR$/CORE/arrays/arrays.iml" />
       <module fileurl="file://$PROJECT_DIR$/CORE/collection framework/collection framework.iml" filepath="$PROJECT_DIR$/CORE/collection framework/collection framework.iml" />
-      <module fileurl="file://$PROJECT_DIR$/CORE/polymorphism/polymorphism.iml" filepath="$PROJECT_DIR$/CORE/polymorphism/polymorphism.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CORE/OOPS/polymorphism/polymorphism.iml" filepath="$PROJECT_DIR$/CORE/OOPS/polymorphism/polymorphism.iml" />
     </modules>
   </component>
 </project>

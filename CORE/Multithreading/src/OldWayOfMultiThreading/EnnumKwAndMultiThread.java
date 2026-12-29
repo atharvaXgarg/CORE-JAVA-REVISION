@@ -1,6 +1,6 @@
 package OldWayOfMultiThreading;
 
-public class Road {
+ class Road {
     public static void main(String[] args) throws InterruptedException {
         TrafficLightThread red = new TrafficLightThread(TrafficColor.RED);
         TrafficLightThread yellow = new TrafficLightThread(TrafficColor.YELLOW);

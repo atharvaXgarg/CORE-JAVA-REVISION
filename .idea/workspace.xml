@@ -4,83 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="70e1bf5b-1a5c-4e04-b7bf-735fa73b9b40" name="Changes" comment="super and this keyword revised">
-      <change afterPath="$PROJECT_DIR$/CORE/OOPS/polymorphism/polymorphism.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Abstraction Inheritance/Abstraction Inheritance.iml" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Abstraction Inheritance/Abstraction Inheritance.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Abstraction Inheritance/src/Abstract_class/Car.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Abstraction Inheritance/src/Abstract_class/Car.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Abstraction Inheritance/src/Abstract_class/Vehicle.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Abstraction Inheritance/src/Abstract_class/Vehicle.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Abstraction Inheritance/src/Abstract_method/Animal.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Abstraction Inheritance/src/Abstract_method/Animal.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Abstraction Inheritance/src/Abstract_method/Cat.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Abstraction Inheritance/src/Abstract_method/Cat.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Abstraction Inheritance/src/Abstract_method/Dog.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Abstraction Inheritance/src/Abstract_method/Dog.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Abstraction Inheritance/src/Chidiya/Eagle.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Abstraction Inheritance/src/Chidiya/Eagle.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Abstraction Inheritance/src/Chidiya/Flyable.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Abstraction Inheritance/src/Chidiya/Flyable.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Abstraction Inheritance/src/Chidiya/bird.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Abstraction Inheritance/src/Chidiya/bird.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Abstraction Inheritance/src/Chidiya/test.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Abstraction Inheritance/src/Chidiya/test.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Abstraction Inheritance/src/InterFace/LandVehicle.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Abstraction Inheritance/src/InterFace/LandVehicle.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Abstraction Inheritance/src/InterFace/Transport.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Abstraction Inheritance/src/InterFace/Transport.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Abstraction Inheritance/src/InterFace/car.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Abstraction Inheritance/src/InterFace/car.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Abstraction Inheritance/src/SHape/Circle.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Abstraction Inheritance/src/SHape/Circle.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Abstraction Inheritance/src/SHape/Shape.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Abstraction Inheritance/src/SHape/Shape.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Abstraction Inheritance/src/SHape/Square.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Abstraction Inheritance/src/SHape/Square.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Abstraction Inheritance/src/SHape/Test.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Abstraction Inheritance/src/SHape/Test.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Abstraction Inheritance/src/Super_keyword/Car.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Abstraction Inheritance/src/Super_keyword/Car.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Abstraction Inheritance/src/Super_keyword/Vehicle.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Abstraction Inheritance/src/Super_keyword/Vehicle.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Class_and_object/Class_and_object.iml" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Class_and_object/Class_and_object.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Class_and_object/src/AnonymousObject.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Class_and_object/src/AnonymousObject.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Class_and_object/src/Code_Blocks.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Class_and_object/src/Code_Blocks.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Class_and_object/src/FinalKeyWord.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Class_and_object/src/FinalKeyWord.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Class_and_object/src/First.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Class_and_object/src/First.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Class_and_object/src/ForNameMethod.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Class_and_object/src/ForNameMethod.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Class_and_object/src/Second.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Class_and_object/src/Second.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Class_and_object/src/SuperKw.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Class_and_object/src/SuperKw.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Class_and_object/src/Third.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Class_and_object/src/Third.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Class_and_object/src/immutableClass.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Class_and_object/src/immutableClass.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Class_and_object/src/toStringMethod.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Class_and_object/src/toStringMethod.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Encapsulation/Encapsulation.iml" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Encapsulation/Encapsulation.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Encapsulation/src/BankAccount.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Encapsulation/src/BankAccount.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Encapsulation/src/Company/AccessEmployee.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Encapsulation/src/Company/AccessEmployee.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Encapsulation/src/Company/Employee.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Encapsulation/src/Company/Employee.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Encapsulation/src/Test2/VerifyOut.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Encapsulation/src/Test2/VerifyOut.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Encapsulation/src/com/Test1/Check.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Encapsulation/src/com/Test1/Check.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Encapsulation/src/com/Test1/Test.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Encapsulation/src/com/Test1/Test.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Encapsulation/src/com/example/geometry/Circle.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Encapsulation/src/com/example/geometry/Circle.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Encapsulation/src/com/example/geometry/Rectangle.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Encapsulation/src/com/example/geometry/Rectangle.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Encapsulation/src/com/example/utils/Calculator.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Encapsulation/src/com/example/utils/Calculator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Inheritance/Inheritance.iml" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Inheritance/Inheritance.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Inheritance/src/In1.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Inheritance/src/In1.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Inheritance/src/Library/Book.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Inheritance/src/Library/Book.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Inheritance/src/Library/DVD.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Inheritance/src/Library/DVD.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Inheritance/src/Library/Magazine.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Inheritance/src/Library/Magazine.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Inheritance/src/Library/libraryItem.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Inheritance/src/Library/libraryItem.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Inheritance/src/Non_Static_inner_class/ArrayOperations.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Inheritance/src/Non_Static_inner_class/ArrayOperations.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Inheritance/src/Person/person.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Inheritance/src/Person/person.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Inheritance/src/Static_inner_class/ArrayOperations.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Inheritance/src/Static_inner_class/ArrayOperations.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Inheritance/src/Threading.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Inheritance/src/Threading.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Inheritance/src/equals/EqualsAndHashcodeTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Inheritance/src/equals/EqualsAndHashcodeTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Inheritance/src/equals/Person.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Inheritance/src/equals/Person.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Inheritance/src/nested/Car.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Inheritance/src/nested/Car.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/polymorphism/polymorphism.iml" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/OOPS.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/polymorphism/src/Casting/Child.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/polymorphism/src/Casting/Child.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/polymorphism/src/Casting/Parent.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/polymorphism/src/Casting/Parent.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/polymorphism/src/Casting/Test.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/polymorphism/src/Casting/Test.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/polymorphism/src/Compile_time/ConstructorOverload.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/polymorphism/src/Compile_time/ConstructorOverload.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/polymorphism/src/Compile_time/Method_Overload.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/polymorphism/src/Compile_time/Method_Overload.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/polymorphism/src/Final_keyword/Car.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/polymorphism/src/Final_keyword/Car.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/polymorphism/src/Final_keyword/Test1.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/polymorphism/src/Final_keyword/Test1.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/polymorphism/src/Upasting_use/Airplane.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/polymorphism/src/Upasting_use/Airplane.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/polymorphism/src/Upasting_use/Car.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/polymorphism/src/Upasting_use/Car.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/polymorphism/src/Upasting_use/Helicopter.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/polymorphism/src/Upasting_use/Helicopter.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/polymorphism/src/Upasting_use/Test.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/polymorphism/src/Upasting_use/Test.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/polymorphism/src/Upasting_use/Vehicle.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/polymorphism/src/Upasting_use/Vehicle.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/polymorphism/src/overrideMethod/Animal.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/polymorphism/src/overrideMethod/Animal.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/polymorphism/src/overrideMethod/Cat.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/polymorphism/src/overrideMethod/Cat.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/polymorphism/src/overrideMethod/Duck.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/polymorphism/src/overrideMethod/Duck.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/polymorphism/src/overrideMethod/Frog.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/polymorphism/src/overrideMethod/Frog.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/polymorphism/src/overrideMethod/Goat.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/polymorphism/src/overrideMethod/Goat.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/polymorphism/src/overrideMethod/Test.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/polymorphism/src/overrideMethod/Test.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/polymorphism/src/overrideMethod/dog.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/polymorphism/src/overrideMethod/dog.java" afterDir="false" />
-    </list>
+    <list default="true" id="70e1bf5b-1a5c-4e04-b7bf-735fa73b9b40" name="Changes" comment="combining abstraction , polymorphism , class and object and inheritance in single oop module" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -309,11 +233,11 @@
       <recent name="C:\Users\hp\IdeaProjects\CORE-JAVA-REVISION\.idea" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\hp\IdeaProjects\CORE-JAVA-REVISION\CORE\OOPS" />
       <recent name="C:\Users\hp\IdeaProjects\CORE-JAVA-REVISION\CORE\arrays\src" />
       <recent name="C:\Users\hp\IdeaProjects\CORE-JAVA-REVISION\CORE\Chapter2\src" />
       <recent name="C:\Users\hp\IdeaProjects\CORE-JAVA-REVISION\CORE\chapter 2\src" />
       <recent name="C:\Users\hp\IdeaProjects\CORE-JAVA-REVISION\CORE" />
-      <recent name="C:\Users\hp\IdeaProjects\CORE-JAVA-REVISION" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -410,7 +334,7 @@
       <workItem from="1798423638120" duration="660000" />
       <workItem from="1798442737401" duration="2880000" />
       <workItem from="1798526668288" duration="128000" />
-      <workItem from="1798530806418" duration="355000" />
+      <workItem from="1798530806418" duration="927000" />
     </task>
     <task id="LOCAL-00001" summary="restructured">
       <option name="closed" value="true" />
@@ -612,7 +536,15 @@
       <option name="project" value="LOCAL" />
       <updated>1798530858922</updated>
     </task>
-    <option name="localTasksCounter" value="26" />
+    <task id="LOCAL-00026" summary="combining abstraction , polymorphism , class and object and inheritance in single oop module">
+      <option name="closed" value="true" />
+      <created>1798531369868</created>
+      <option name="number" value="00026" />
+      <option name="presentableId" value="LOCAL-00026" />
+      <option name="project" value="LOCAL" />
+      <updated>1798531369868</updated>
+    </task>
+    <option name="localTasksCounter" value="27" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -652,7 +584,8 @@
     <MESSAGE value="for name Class method" />
     <MESSAGE value="Anonymous Object" />
     <MESSAGE value="super and this keyword revised" />
-    <option name="LAST_COMMIT_MESSAGE" value="super and this keyword revised" />
+    <MESSAGE value="combining abstraction , polymorphism , class and object and inheritance in single oop module" />
+    <option name="LAST_COMMIT_MESSAGE" value="combining abstraction , polymorphism , class and object and inheritance in single oop module" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

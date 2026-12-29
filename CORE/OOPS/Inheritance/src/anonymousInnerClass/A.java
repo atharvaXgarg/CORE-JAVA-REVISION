@@ -17,5 +17,6 @@ class B
             }
         };
         a.f();
+        // already seen in lambda expressions with interfaces
     }
 }

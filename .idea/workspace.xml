@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="70e1bf5b-1a5c-4e04-b7bf-735fa73b9b40" name="Changes" comment="combining abstraction , polymorphism , class and object and inheritance in single oop module" />
+    <list default="true" id="70e1bf5b-1a5c-4e04-b7bf-735fa73b9b40" name="Changes" comment="aNONYMOUS INNER CLASS">
+      <change beforePath="$PROJECT_DIR$/CORE/OOPS/Inheritance/src/anonymousInnerClass/A.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/OOPS/Inheritance/src/anonymousInnerClass/A.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -127,6 +129,7 @@
     "Application.ArrayIndexException.executor": "Run",
     "Application.ArrayReverse.executor": "Run",
     "Application.ArrayTest.executor": "Run",
+    "Application.B.executor": "Run",
     "Application.BankAccount.executor": "Run",
     "Application.BankUser.executor": "Run",
     "Application.BuilderAndBuffer.executor": "Run",
@@ -334,7 +337,7 @@
       <workItem from="1798423638120" duration="660000" />
       <workItem from="1798442737401" duration="2880000" />
       <workItem from="1798526668288" duration="128000" />
-      <workItem from="1798530806418" duration="927000" />
+      <workItem from="1798530806418" duration="1338000" />
     </task>
     <task id="LOCAL-00001" summary="restructured">
       <option name="closed" value="true" />
@@ -544,7 +547,15 @@
       <option name="project" value="LOCAL" />
       <updated>1798531369868</updated>
     </task>
-    <option name="localTasksCounter" value="27" />
+    <task id="LOCAL-00027" summary="aNONYMOUS INNER CLASS">
+      <option name="closed" value="true" />
+      <created>1798534614765</created>
+      <option name="number" value="00027" />
+      <option name="presentableId" value="LOCAL-00027" />
+      <option name="project" value="LOCAL" />
+      <updated>1798534614765</updated>
+    </task>
+    <option name="localTasksCounter" value="28" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -585,7 +596,8 @@
     <MESSAGE value="Anonymous Object" />
     <MESSAGE value="super and this keyword revised" />
     <MESSAGE value="combining abstraction , polymorphism , class and object and inheritance in single oop module" />
-    <option name="LAST_COMMIT_MESSAGE" value="combining abstraction , polymorphism , class and object and inheritance in single oop module" />
+    <MESSAGE value="aNONYMOUS INNER CLASS" />
+    <option name="LAST_COMMIT_MESSAGE" value="aNONYMOUS INNER CLASS" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

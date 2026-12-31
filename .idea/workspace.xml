@@ -4,9 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="70e1bf5b-1a5c-4e04-b7bf-735fa73b9b40" name="Changes" comment="Enum keyword">
-      <change beforePath="$PROJECT_DIR$/CORE/Basics/src/Value_Reference/passByReference.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/CORE/Basics/src/Value_Reference/passByValue.java" beforeDir="false" />
+    <list default="true" id="70e1bf5b-1a5c-4e04-b7bf-735fa73b9b40" name="Changes" comment="Java is strictly pass by value">
+      <change afterPath="$PROJECT_DIR$/CORE/Basics/src/EnumRelook/EnumWithMethods.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CORE/Basics/src/EnumRelook/Status.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CORE/Functional programming/src/live/atharvagarg/lambda/LambdaExpReturnValue.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/CORE/Functional programming/src/live/atharvagarg/lambda/LambdaWithParam.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CORE/Functional programming/src/live/atharvagarg/lambda/TestingLambda.java" beforeDir="false" afterPath="$PROJECT_DIR$/CORE/Functional programming/src/live/atharvagarg/lambda/TestingLambda.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Basics/Value_Reference/passByReference.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Basics/Value_Reference/passByValue.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Functional programming/live/atharvagarg/FilterAndReduce/TestingReduce$1.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Functional programming/live/atharvagarg/FilterAndReduce/TestingReduce$1.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Functional programming/live/atharvagarg/FilterAndReduce/TestingReduce.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Functional programming/live/atharvagarg/FilterAndReduce/TestingReduce.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Functional programming/live/atharvagarg/lambda/TestingLambda.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Functional programming/live/atharvagarg/lambda/TestingLambda.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -140,6 +149,7 @@
     "Application.Collections_utilityTest.executor": "Run",
     "Application.ConstructorOverload.executor": "Run",
     "Application.DeletionOfElement.executor": "Run",
+    "Application.Demo.executor": "Run",
     "Application.DieGame.executor": "Run",
     "Application.EqualsAndHashcodeTest.executor": "Run",
     "Application.Ex_1.executor": "Run",
@@ -151,6 +161,8 @@
     "Application.HetrogeneousArray.executor": "Run",
     "Application.In1.executor": "Run",
     "Application.JoinMethod.executor": "Run",
+    "Application.LambdaExpReturnValue.executor": "Run",
+    "Application.LambdaWithParam.executor": "Run",
     "Application.Method_Overload.executor": "Run",
     "Application.MotorCycle.executor": "Run",
     "Application.NumberOccurrence.executor": "Run",
@@ -197,7 +209,7 @@
     "Application.priority_Thread.executor": "Run",
     "Application.sequence.executor": "Run",
     "Application.studentTest.executor": "Run",
-    "Application.test.executor": "Run",
+    "Application.test.executor": "Debug",
     "Application.test1.executor": "Run",
     "Application.testBox.executor": "Run",
     "Application.testGeneric_Class.executor": "Run",
@@ -338,7 +350,8 @@
       <workItem from="1798423638120" duration="660000" />
       <workItem from="1798442737401" duration="2880000" />
       <workItem from="1798526668288" duration="128000" />
-      <workItem from="1798530806418" duration="2617000" />
+      <workItem from="1798530806418" duration="5525000" />
+      <workItem from="1798696079979" duration="792000" />
     </task>
     <task id="LOCAL-00001" summary="restructured">
       <option name="closed" value="true" />
@@ -580,7 +593,15 @@
       <option name="project" value="LOCAL" />
       <updated>1798536464592</updated>
     </task>
-    <option name="localTasksCounter" value="31" />
+    <task id="LOCAL-00031" summary="Java is strictly pass by value">
+      <option name="closed" value="true" />
+      <created>1798536793846</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1798536793846</updated>
+    </task>
+    <option name="localTasksCounter" value="32" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -598,7 +619,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="heterogeneous arrays in java" />
     <MESSAGE value="encapsulation , Switch case , ternary operator" />
     <MESSAGE value="recursion , do while, for each , Math class more functions" />
     <MESSAGE value="changed from oops1 to encapsulation" />
@@ -623,7 +643,8 @@
     <MESSAGE value="aNONYMOUS INNER CLASS" />
     <MESSAGE value="added comment that seen something similar in lambda expression (anonymous inner class)" />
     <MESSAGE value="Enum keyword" />
-    <option name="LAST_COMMIT_MESSAGE" value="Enum keyword" />
+    <MESSAGE value="Java is strictly pass by value" />
+    <option name="LAST_COMMIT_MESSAGE" value="Java is strictly pass by value" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
